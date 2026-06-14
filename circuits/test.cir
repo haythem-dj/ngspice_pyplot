@@ -1,0 +1,8 @@
+Testing Circuit
+
+.tran 1u 1e10
+
+V1 vcc gnd 5
+R1 vcc gnd 1k
+
+.end
